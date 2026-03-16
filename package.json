@@ -4,6 +4,9 @@
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "test": "echo 'Tests OK'"
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
   }
 }
